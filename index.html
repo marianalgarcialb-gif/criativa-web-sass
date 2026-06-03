@@ -23,20 +23,20 @@
   ========================================= -->
   <header class="header">
 
-    <div class="container header-content">
+    <div class="container header__content">
 
       <!-- LOGO -->
       <div>
-        <img src="logo-criativa-web-02.png" alt="Logo da Criativa Web" class="logo">
+        <img src="logo-criativa-web-02.png" alt="Logo da Criativa Web" class="header__logo">
       </div>
 
       <!-- MENU -->
-      <nav class="navbar">
-        <ul class="menu">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#depoimentos">Depoimentos</a></li>
-          <li><a href="#contato">Contato</a></li>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#sobre" >Sobre</a></li>
+          <li class="nav__item"><a class="nav__link" href="#servicos">Serviços</a></li>
+          <li class="nav__item"><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contato">Contato</a></li>
         </ul>
       </nav>
 
@@ -49,7 +49,7 @@
   ========================================= -->
 <section class="hero" id="home">
 
-  <picture class="hero-banner">
+  <picture class="hero__background">
 
     <source 
       media="(max-width: 768px)" 
@@ -59,33 +59,29 @@
     <img 
       src="hero-desktop.webp"
       alt="Banner principal"
-      class="hero-image"
+      class="hero__image"
     >
 
   </picture>
 
-  <div class="container hero-content">
+  <div class="container hero__content">
 
-    <div class="hero-text">
-
-      <span class="hero-tag">
+      <span class="hero__tag">
         Soluções digitais para sua empresa
       </span>
 
-      <h1>
+      <h1 class="hero__title">
         Criamos experiências digitais modernas para marcas que desejam crescer
       </h1>
 
-      <p>
+      <p class="hero__description">
         Desenvolvimento web, design estratégico e marketing digital
         para transformar visitantes em clientes.
       </p>
 
-      <a href="#contato" class="btn-primary">
+      <a class="hero__button-link btn-primary" href="#contato">
         Solicitar orçamento
       </a>
-
-    </div>
 
   </div>
 
@@ -98,35 +94,32 @@
 
     <div class="container">
 
-      <div class="about-content">
+      <div class="title">
+            <span class="title__tag">Sobre nós</span>
+            <h2 class="title__main">Transformamos ideias em presença digital</h2>
+      </div>
 
-        <div class="about-text">
+      <div class="about__content">
 
-          <span class="section-tag">
-            Sobre nós
-          </span>
+        <div class="about__text">
 
-          <h2>
-            Transformamos ideias em presença digital
-          </h2>
+            <p class="about__paragraph">
+              A Agência Criativa Web nasceu com o objetivo de ajudar empresas
+              a conquistarem espaço no ambiente digital com soluções modernas,
+              rápidas e eficientes.
+            </p>
 
-          <p>
-            A Agência Criativa Web nasceu com o objetivo de ajudar empresas
-            a conquistarem espaço no ambiente digital com soluções modernas,
-            rápidas e eficientes.
-          </p>
-
-          <p>
-            Trabalhamos com foco em performance, design e experiência do usuário,
-            entregando projetos personalizados para cada cliente.
-          </p>
+            <p class="about__paragraph">
+              Trabalhamos com foco em performance, design e experiência do usuário,
+              entregando projetos personalizados para cada cliente.
+            </p>
 
         </div>
 
-        <div class="about-image">
+        <div class="about__media">
 
-          <img
-            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+          <img class="about__image"
+            src="equipe-trabalhando.avif"
             alt="Equipe trabalhando">
 
         </div>
@@ -144,68 +137,68 @@
 
     <div class="container">
 
-      <div class="section-title">
-        <span class="section-tag">Serviços</span>
-        <h2>O que fazemos</h2>
+      <div class="title">
+        <span class="title__tag title__tag--dark">Serviços</span>
+        <h2 class="title__main title__main--dark">O que fazemos</h2>
       </div>
 
-      <div class="services-grid">
+      <div class="services__content">
 
         <!-- CARD -->
-        <article class="service-card">
+        <article class="card">
 
-          <div class="service-icon">
+          <div class="card__icon">
             <i class="fa-solid fa-code"></i>
           </div>
 
-          <h3>Desenvolvimento Web</h3>
+          <h3 class="card__title">Desenvolvimento Web</h3>
 
-          <p>
+          <p class="card__description">
             Sites modernos, rápidos e responsivos para fortalecer sua marca.
           </p>
 
         </article>
 
         <!-- CARD -->
-        <article class="service-card">
+        <article class="card">
 
-          <div class="service-icon">
+          <div class="card__icon">
             <i class="fa-solid fa-pen-ruler"></i>
           </div>
 
-          <h3>Design Gráfico</h3>
+          <h3 class="card__title">Design Gráfico</h3>
 
-          <p>
+          <p class="card__description">
             Identidade visual criativa para destacar sua empresa no mercado.
           </p>
 
         </article>
 
         <!-- CARD -->
-        <article class="service-card">
+        <article class="card">
 
-          <div class="service-icon">
+          <div class="card__icon">
             <i class="fa-solid fa-chart-line"></i>
           </div>
 
-          <h3>SEO</h3>
+          <h3 class="card__title">SEO</h3>
 
-          <p>
+          <p class="card__description">
             Estratégias para melhorar seu posicionamento no Google.
           </p>
 
         </article>
 
         <!-- CARD -->
-        <article class="service-card">
+        <article class="card">
 
-          <div class="service-icon">
+          <div class="card__icon">
             <i class="fa-solid fa-bullhorn"></i>
           </div>
 
-          <h3>Tráfego Pago</h3>
+          <h3 class="card__title">Tráfego Pago</h3>
 
-          <p>
+          <p class="card__description">
             Campanhas inteligentes para aumentar leads e vendas.
           </p>
 
@@ -213,9 +206,9 @@
 
       </div>
 
-      <div class="services-button">
+      <div class="services__button">
 
-        <a href="#contato" class="btn-primary">
+        <a class="services__button-link btn-primary" href="#contato">
           Entre em contato
         </a>
 
@@ -232,44 +225,44 @@
 
     <div class="container">
 
-      <div class="section-title">
-        <span class="section-tag">Depoimentos</span>
-        <h2>O que nossos clientes dizem</h2>
+      <div class="title">
+        <span class="title__tag">Depoimentos</span>
+        <h2 class="title__main">O que nossos clientes dizem</h2>
       </div>
 
-      <div class="testimonials-grid">
+      <div class="testimonials__content">
 
         <!-- CARD -->
-        <article class="testimonial-card">
+        <article class="testimonials__card">
 
-          <p>
+          <p class="testimonials__card-description">
             “A equipe superou nossas expectativas.
             Nosso site ficou moderno e aumentamos nossos contatos.”
           </p>
 
-          <h4>Mariana Souza</h4>
+          <h4 class="testimonials__card-name">Mariana Souza</h4>
 
         </article>
 
         <!-- CARD -->
-        <article class="testimonial-card">
+        <article class="testimonials__card">
 
-          <p>
+          <p class="testimonials__card-description">
             “Excelente atendimento e muita qualidade no desenvolvimento.”
           </p>
 
-          <h4>Carlos Mendes</h4>
+          <h4 class="testimonials__card-name">Carlos Mendes</h4>
 
         </article>
 
         <!-- CARD -->
-        <article class="testimonial-card">
+        <article class="testimonials__card">
 
-          <p>
+          <p class="testimonials__card-description">
             “Nossa presença digital mudou completamente após o trabalho da agência.”
           </p>
 
-          <h4>Fernanda Lima</h4>
+          <h4 class="testimonials__card-name">Fernanda Lima</h4>
 
         </article>
 
@@ -286,45 +279,46 @@
 
     <div class="container">
 
-      <div class="section-title">
-        <span class="section-tag">Contato</span>
-        <h2>Fale com a gente</h2>
+      <div class="title">
+        <span class="title__tag title__tag--dark">Contato</span>
+        <h2 class="title__main title__main--dark">Fale com a gente</h2>
       </div>
 
-      <div class="contact-content">
+      <div class="contact__content">
 
         <!-- INFO -->
-        <div class="contact-info">
+        <div class="contact__info">
 
-          <div class="contact-item">
+          <div class="contact__item">
             <i class="fa-solid fa-location-dot"></i>
-            <p>São Carlos - SP</p>
+            <p class="contact__text">São Carlos - SP</p>
           </div>
 
-          <div class="contact-item">
+          <div class="contact__item">
             <i class="fa-solid fa-phone"></i>
-            <p>(16) 99999-9999</p>
+            <p class="contact__text">(16) 99999-9999</p>
           </div>
 
-          <div class="contact-item">
+          <div class="contact__item">
             <i class="fa-solid fa-envelope"></i>
-            <p>contato@agenciacriativaweb.com</p>
+            <p class="contact__text">contato@agenciacriativaweb.com</p>
           </div>
 
         </div>
 
         <!-- FORM -->
-        <form class="contact-form">
+        <form class="contact__form">
 
-          <input type="text" placeholder="Seu nome">
+          <input class="contact__form-input" type="text" placeholder="Seu nome">
 
-          <input type="email" placeholder="Seu e-mail">
+          <input class="contact__form-input" type="email" placeholder="Seu e-mail">
 
           <textarea
+            class="contact__form-textarea"
             rows="5"
             placeholder="Digite sua mensagem"></textarea>
 
-          <button type="submit" class="btn-primary">
+          <button type="submit" class="contact__form-button btn-primary">
             Enviar mensagem
           </button>
 
@@ -341,56 +335,60 @@
   ========================================= -->
   <footer class="footer">
 
-    <div class="container footer-content">
+    <div class="container footer__content">
 
       <!-- COLUNA 1 -->
-      <div class="footer-column">
+      <div class="footer__column">
 
         <div>
-          <img src="logo-criativa-web-02.png" alt="Logo da Criativa Web" class="logo">
+          <img src="logo-criativa-web-02.png" alt="Logo da Criativa Web" class="footer__logo">
         </div>
 
-        <p>
+        <p class="footer__text">
           Criamos soluções digitais modernas para empresas que desejam crescer.
         </p>
 
       </div>
 
       <!-- COLUNA 2 -->
-      <div class="footer-column">
+      <div class="footer__column">
 
-        <h3>Menu</h3>
+        <h3 class="footer__title">Menu</h3>
 
-        <ul class="footer-menu">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#depoimentos">Depoimentos</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
+        <nav class="nav nav--footer">
+
+          <ul class="nav__list nav__list--footer">
+            <li class="nav__item"><a class="nav__link" href="#home">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></li>
+            <li class="nav__item"><a class="nav__link" href="#servicos">Serviços</a></li>
+            <li class="nav__item"><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+            <li class="nav__item"><a class="nav__link" href="#contato">Contato</a></li>
+          </ul>
+
+        </nav>  
 
       </div>
 
       <!-- COLUNA 3 -->
-      <div class="footer-column">
+      <div class="footer__column">
 
-        <h3>Contato</h3>
+        <h3 class="footer__title">Contato</h3>
 
-        <p>Email: contato@agenciacriativaweb.com</p>
-        <p>Telefone: (16) 99999-9999</p>
+        <p class="footer__text">Email: contato@agenciacriativaweb.com</p>
+        <p class="footer__text">Telefone: (16) 99999-9999</p>
 
         <!-- REDES SOCIAIS -->
         <div class="social-links">
 
-          <a href="#">
+          <a class="social-links__link" href="#">
             <i class="fa-brands fa-instagram"></i>
           </a>
 
-          <a href="#">
+          <a class="social-links__link" href="#">
             <i class="fa-brands fa-facebook-f"></i>
           </a>
 
-          <a href="#">
+          <a class="social-links__link" href="#">
             <i class="fa-brands fa-linkedin-in"></i>
           </a>
 
@@ -400,8 +398,8 @@
 
     </div>
 
-    <div class="footer-bottom">
-      <p>© 2026 Agência Criativa Web - Todos os direitos reservados.</p>
+    <div class="footer__bottom">
+      <p class="footer__copyright">© 2026 Agência Criativa Web - Todos os direitos reservados.</p>
     </div>
 
   </footer>
