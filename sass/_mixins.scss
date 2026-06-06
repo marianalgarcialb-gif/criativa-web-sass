@@ -1,0 +1,45 @@
+@use "variaveis";
+@use "sass:color";
+
+
+
+/* =====================================================================
+MIXINS - ESTILOS REUTILIZÁVEIS
+===================================================================== */
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-center-left {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+@mixin button-style($primary-color, $text-color-dark, $border-radius) {
+  padding: 14px 28px;
+  background: variaveis.$primary-color;
+  color: variaveis.$text-color-dark;
+  border-radius: variaveis.$border-radius;
+  font-weight: bold;
+  transition: .3s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+@mixin button-hover($primary-color, $text-color-dark) {
+  color: variaveis.$text-color-dark;
+  background: color.adjust(variaveis.$primary-color, $lightness: -20%);
+}
+
+@mixin card-style($tertiary-color, $espacamento, $border-radius) {
+  background: variaveis.$tertiary-color;
+  padding: variaveis.$espacamento;
+  border-radius: variaveis.$border-radius;
+  transition: .3s;
+}
+
+@mixin card-hover {
+  transform: translateY(-5px);
+}

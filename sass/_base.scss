@@ -1,0 +1,31 @@
+@use "variaveis";
+
+/* =====================================================================
+BASE
+===================================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', 'Lato', sans-serif;
+  background: variaveis.$bg-color-dark;
+  color: variaveis.$text-color-light;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}

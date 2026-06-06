@@ -1,0 +1,333 @@
+@use "sass:math";
+@use "variaveis";
+@use "layout";
+@use "base";
+@use "mixins";
+@use "componentes";
+
+
+
+/* ==================================================================
+SECTIONS
+================================================================== */
+
+/* ========================================
+HEADER
+======================================== */
+.header {
+  padding: variaveis.$espacamento 0;
+  border-bottom: 1px solid rgba(255,255,255,.1);
+  position: sticky;
+  top: 0;
+  background: variaveis.$bg-color-dark;
+  z-index: 1000;
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: variaveis.$espacamento;
+    }
+
+    &__logo {
+        width: 180px;
+        height: auto;
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+}
+
+/* ========================================
+HERO
+======================================== */
+.hero {
+  position: relative;
+  min-height: 80vh;
+  overflow: hidden;
+
+  @include mixins.flex-center-left;
+
+
+    &__background {
+        position: absolute;
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+        filter: brightness(40%);
+
+        z-index: 1;
+    }
+
+    &__image {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+
+        display: block;
+    }
+
+    &__content {
+        position: relative;
+        z-index: 2;
+
+        color: variaveis.$text-color-light;
+    }
+
+    &__tag {
+        display: inline-block;
+        margin-bottom: variaveis.$espacamento;
+        padding: 8px 16px;
+        border-radius: variaveis.$border-radius;
+        background: rgba(255,255,255,.1);
+        color: variaveis.$primary-color;
+    }
+
+    &__title {
+        font-size: 2.3rem;
+        line-height: 1.2;
+        margin-bottom: variaveis.$espacamento;
+    }
+
+    &__description {
+        font-family: variaveis.$paragraph-font;
+        color: variaveis.$text-color-light;
+        margin-bottom: variaveis.$espacamento;
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            text-align: left;
+        }
+
+        &__title {
+            font-size: 4rem;
+            max-width: 700px;
+        }
+
+        &__description {
+            font-family: variaveis.$paragraph-font;
+            max-width: 600px;
+        }
+    }
+}
+
+/* ========================================
+ABOUT
+======================================== */
+.about{
+    background: variaveis.$bg-color-dark;
+
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: calc(variaveis.$espacamento * 2);
+    }
+
+    &__text{
+        margin-top: variaveis.$espacamento;
+        color: variaveis.$text-color-light;
+    }
+
+    &__paragraph {
+        font-family: variaveis.$paragraph-font;
+        margin-bottom: variaveis.$espacamento;
+    }
+
+    &__image {
+        border-radius: variaveis.$border-radius;
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            flex-direction: row;
+            align-items: center;
+        }
+
+        &__text,
+        &__media {
+            flex: 1;
+        }
+    }
+} 
+
+/* ========================================
+SERVICES
+======================================== */
+
+.services {
+  background: variaveis.$bg-color-light;
+
+
+    &__content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: variaveis.$espacamento;
+    }
+
+    &__button {
+        display: flex;
+        justify-content: center;
+        margin-top: calc(variaveis.$espacamento * 2);
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+}
+
+/* ========================================
+TESTIMONIALS
+======================================== */
+
+.testimonials {
+    background: variaveis.$bg-color-dark;
+
+
+    &__content {
+        display: grid;
+        gap: variaveis.$espacamento;
+    }
+
+    &__card {
+        @include mixins.card-style(variaveis.$tertiary-color, variaveis.$espacamento, variaveis.$border-radius);
+    
+        &:hover {
+            @include mixins.card-hover;
+        }
+    }
+
+    &__card-description {
+        font-family: variaveis.$paragraph-font;
+        color: variaveis.$text-color-light;
+    }
+
+    &__card-name {
+        margin-top: calc(variaveis.$espacamento / 2);
+        font-weight: bold;
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+}
+
+/* ========================================
+CONTACT
+======================================== */
+.contact {
+  background: variaveis.$bg-color-light;
+
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: calc(variaveis.$espacamento * 2);
+    }
+
+    &__text {
+        color: variaveis.$text-color-dark;
+        margin-bottom: variaveis.$espacamento;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: variaveis.$espacamento;
+        margin-bottom: variaveis.$espacamento;
+    
+
+        & i {
+            color: variaveis.$primary-color;
+        }
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: variaveis.$espacamento;
+    }
+
+    &__form-input, &__form-textarea {
+        width: 100%;
+        padding: variaveis.$espacamento;
+        border: none;
+        border-radius: variaveis.$border-radius;
+        outline: none;
+    }
+
+    &__form-button {
+        border: none;
+        cursor: pointer;
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            flex-direction: row;
+        }
+
+        &__info,
+        &__form {
+            flex: 1;
+        }
+    }
+}
+
+/* ========================================
+FOOTER
+======================================== */
+.footer {
+  background: variaveis.$bg-color-dark;
+  padding-top: calc(variaveis.$espacamento * 3);
+
+
+    &__content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: calc(variaveis.$espacamento * 2);
+    }
+
+    &__title {
+        margin-bottom: variaveis.$espacamento;
+    }
+
+    &__text {
+        color: variaveis.$text-color-light;
+    }
+
+    &__bottom {
+        text-align: center;
+        margin-top: calc(variaveis.$espacamento * 2);
+        padding: variaveis.$espacamento;
+        border-top: 1px solid rgba(255,255,255,.1);
+    }
+
+    &__copyright {
+        color: variaveis.$text-color-light;
+        font-size: .8rem;
+    }
+
+    @media(min-width: 768px) {
+
+        &__content {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+}

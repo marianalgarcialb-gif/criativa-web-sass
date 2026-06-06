@@ -1,0 +1,141 @@
+@use "variaveis";
+@use "mixins";
+@use "sass:math";
+@use "sass:color";
+
+/* ====================================================================
+COMPONENTES
+==================================================================== */
+
+
+/* ========================================
+BOTÃO
+======================================== */
+.btn-primary {
+    @include mixins.button-style(variaveis.$primary-color, variaveis.$text-color-dark, variaveis.$border-radius);
+}
+
+.btn-primary:hover {
+    @include mixins.button-hover(variaveis.$primary-color, variaveis.$text-color-dark);
+}
+
+/* ========================================
+TÍTULO
+======================================== */
+
+.title {
+  text-align: center;
+  margin-bottom: calc(variaveis.$espacamento * 2);
+
+
+    &__tag {
+        display: inline-block;
+        margin-bottom: variaveis.$espacamento;
+        color: variaveis.$primary-color;
+    
+
+        &--dark {
+            color: color.adjust(variaveis.$primary-color, $lightness: -50%);
+        }
+    } 
+
+    &__main {
+        font-size: 2rem;
+    
+
+        &--dark {
+            color: variaveis.$text-color-dark;
+        }
+    } 
+}
+
+/* ========================================
+NAV
+======================================== */
+.nav {
+    background: variaveis.$bg-color-dark;
+
+    &__list {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        gap: variaveis.$espacamento;
+        flex-wrap: wrap;
+        justify-content: center;
+    
+
+        &--footer {
+            flex-direction: column;
+        }
+    }
+
+    &__link {
+        color: variaveis.$text-color-light;
+        transition: .3s;
+        font-size: .7rem;
+        text-transform: uppercase;
+        font-weight: bold;
+
+        &:hover {
+            color: variaveis.$primary-color;
+        }
+    }
+}
+
+/* ========================================
+CARDS
+======================================== */
+
+.card {
+  @include mixins.card-style(variaveis.$tertiary-color, variaveis.$espacamento, variaveis.$border-radius);
+
+    &:hover {
+        @include mixins.card-hover;
+    }
+
+    &__icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background: variaveis.$primary-color;
+        color: variaveis.$secondary-color;
+        font-size: 1.5rem;
+        margin-bottom: variaveis.$espacamento;
+        @include mixins.flex-center;
+    }
+
+    &__title {
+        margin-bottom: variaveis.$espacamento;
+    }
+
+    &__description {
+        font-family: variaveis.$paragraph-font;
+        color: variaveis.$text-color-light;
+    }
+}
+
+
+/* ========================================
+SOCIAL LINKS
+======================================== */
+
+.social-links {
+  margin-top: variaveis.$espacamento;
+  display: flex;
+  gap: variaveis.$espacamento;
+
+
+    &__link {
+        width: 40px;
+        height: 40px;
+        background: variaveis.$primary-color;
+        color: variaveis.$secondary-color;
+        border-radius: 50%;
+        @include mixins.flex-center;
+
+        &:hover {
+            background: color.adjust(variaveis.$primary-color, $lightness: -20%);
+        }
+    }
+
+}
